@@ -1,1 +1,6 @@
-ajazz, aj159, aj159-nl-p, linux, kubuntu, mouse-driver, gaming-mouse, hid, usb-hid, open-source, webusb, mouse-configuration, micetil
+---
+
+*AJAZZ AJ159 NL P control panel — Linux, vendor HID protocol, every write
+verified by the device.*
+
+Licensed under the GNU Affero General Public License v3.0.
