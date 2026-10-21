@@ -1,0 +1,1 @@
+ajazz, aj159, aj159-nl-p, linux, kubuntu, mouse-driver, gaming-mouse, hid, usb-hid, open-source, webusb, mouse-configuration, micetil
