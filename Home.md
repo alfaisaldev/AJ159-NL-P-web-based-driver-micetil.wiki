@@ -1,0 +1,2 @@
+Micetil: Open-source, web-based Linux driver for the AJAZZ AJ159 NL P mouse. Configure your mouse on Linux without proprietary Windows software.
+ajazz, aj159, aj159-nl-p, linux, kubuntu, mouse-driver, gaming-mouse, hid, usb-hid, open-source, webusb, mouse-configuration, micetil
